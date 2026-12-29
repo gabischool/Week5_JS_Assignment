@@ -16,9 +16,16 @@ const fruits = ["apple", "banana", "orange"];
 // 1. Add "mango" to the end
 // 2. Remove the FIRST item (.shift())
 // 3. Log the final array
-// 4. Log fruits.length
+// 4. Log fruits.lengtH
 
 // ✍️ Solve it here ✍️
+
+ fruits.push ("mango")
+fruits.shift()
+console.log ("mango")
+ fruits [3]
+ console.log (fruits)
+ console.log (fruits.length)
 
 
 
@@ -39,7 +46,10 @@ const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
 
 // ✍️ Solve it here ✍️
 
+// cities.forEach(function(number, item ){
+// console.log(item)
 
+// })
 
 
 /* ------------------------------------------------------------
@@ -51,12 +61,24 @@ const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
    4. Log the whole student object
    ------------------------------------------------------------ */
 
-// ✍️ Solve it here ✍️
+// // ✍️ Solve it here 
+
+let student =
+   name: Aisha
+   age:19
+   isEnrolled
+
+student.name
+student.age +20
+
+    
 
 
 
+ }
 
-/* ------------------------------------------------------------
+
+ /* ------------------------------------------------------------
    Task 4: Array of Objects 🎓
 
    Use .forEach() to log each student as:
@@ -66,13 +88,17 @@ const cities = ["Mogadishu", "Hargeisa", "Bosaso", "Garowe"];
    ------------------------------------------------------------ */
 
 const students = [
-  { name: "Fatuma",  score: 92 },
-  { name: "Asha",    score: 68 },
-  { name: "Khadija", score: 85 }
-];
+    { name: "Fatuma",  score: 92 },
+    { name: "Asha",    score: 68 },
+    { name:"khadija",   score: 85}
+   ];
 
-// ✍️ Solve it here ✍️
+// // // ✍️ Solve it here ✍️
 
+ students.forEach(function(student  ){
+//     console.log( student.name ,student.score)
+    
+//  })
 
 
 
@@ -83,4 +109,9 @@ const students = [
    with a score >= 70.
    ------------------------------------------------------------ */
 
-// ✍️ Stretch: solve it here ✍️
+// ✍️ Stretch: solve it here ✍️ 
+
+student.forEach(function(student ,score ){
+console.log(student . score >=70)
+
+})
